@@ -1,0 +1,7 @@
+network: cronos
+addresses:
+  - "0xYourWalletAddressHere"
+  - "0xAnotherAddressHere"
+infura_key: "your_infura_project_id"
+pending: true
+export: ""
